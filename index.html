@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Flores Amarillas 🌻</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="starsCanvas" aria-hidden="true"></canvas>
+
+  <div class="container" role="main">
+    <h1 class="titulo">Una abejita puede hacer florecer a miles de flores por el mundo.</h1>
+    <h2 class="subtitulo">Tu eres la abejita que hace florecer mi mundo.</h2>
+    
+    <div class="ramo">
+      <img src="ramo.png" alt="Ramo de girasoles" loading="lazy"> 
+    </div>
+    
+    <!-- Abejita moviéndose sobre el ramo (hermana del ramo, no anidada) -->
+    <div class="abejita">
+      <img id="beeImg" src="abejita.png" alt="abejita volando" loading="lazy">
+    </div>
+
+    <div class="globos" role="banner">
+      <span>❤️</span>
+      <span>T</span>
+      <span>E</span>
+      <span>❤️</span>
+      <span>A</span>
+      <span>M</span>
+      <span>O</span>
+      <span>❤️</span>
+    </div>
+  </div>
+
+  <!-- Fuegos artificiales -->
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
